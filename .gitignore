@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Datos (se regeneran con los scripts)
+data/raw/
+data/interim/
+data/processed/
+
+# Entorno
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Temporales de Office
+~$*
